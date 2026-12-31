@@ -1,6 +1,7 @@
 import bed from "./images/bed.png"
 import size from "./images/size.png"
 import location from "./images/location.png"
+import { Link } from "react-router-dom"
 function PopularResidence(props) {
   return (
     <div className="hover:scale-102 shadow-xl   p-[30px] h-auto min-h-64">
@@ -10,10 +11,12 @@ function PopularResidence(props) {
 
       <div className="bg-[#DDC6BA] rounded-b-lg pt-[20px] itemx-stretch">
 
-        <div className="flex p-2  gap-2">
+        <Link to={`/${props.locationAddress}`}>
+          <div className="flex p-2  gap-2">
             <img className="h-6" src={location} alt="location" />
             <h3 className="font-bold">{props.locationAddress}</h3>
         </div>
+        </Link>
 
         <div className="flex justify-between mx-2 my-4 px-2">
             <div className="flex gap-2">

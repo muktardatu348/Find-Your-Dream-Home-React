@@ -5,9 +5,9 @@ import mask_group from "./images/Mask_group.png"
 import services from "./images/service.png"
 function Hero2() {
   return (
-    <div className='p-[20px]'>
+    <div className='px-6'>
       <div className='flex justify-between gap-4 py-4 my-4 h-100'>
-        <div className='my-4 flex justify-center items-center p-[10px]'>
+        <div className='my-4 flex justify-center items-center'>
              <img className='hover:scale-107 shadow-xl shadow-black trnsition duration-1000  h-60 w-60 md:h-70 md:w-70 lg:h-80 lg:h-80'  src={mask_group} alt="Home image" />
         </div>
        
@@ -41,7 +41,7 @@ function Hero2() {
         <p className="text-center">Elevating The Home Buying Experience With Expertise,
           Integrity, and Unmatched personalised Service
         </p>
-        <div className='flex gap-8 my-4 grid grid-cols-2 md:grids-cols-4'>
+        <div className='flex gap-8 my-4 grid grid-cols-2 md:grid-cols-4'>
             <div className='hover:scale-102 trnsition duration-1000 shadow-xl shadow-gray-400  bg-[#DDC6BA] rounded p-4'>
                 <img className='bg-white rounded p-2' src={map_pin} alt="map-pin" />
                 <h1 className='font-bold'>Expert Guidence</h1>
